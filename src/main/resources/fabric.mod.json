@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "donutprice",
+  "version": "${version}",
+  "name": "DonutPrice",
+  "description": "Ceny z /ah DonutSMP w dymku przedmiotu",
+  "authors": [],
+  "license": "CC0-1.0",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.donutprice.DonutPrice"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
